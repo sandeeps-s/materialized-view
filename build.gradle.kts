@@ -52,6 +52,13 @@ dependencies {
 	testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test")
 	testImplementation("org.springframework.cloud:spring-cloud-stream-test-binder")
 	testImplementation("org.springframework.kafka:spring-kafka-test")
+	testImplementation("org.springframework.cloud:spring-cloud-stream-test-support")
+	testImplementation("org.testcontainers:kafka")
+	testImplementation("org.testcontainers:junit-jupiter")
+	testImplementation("org.testcontainers:testcontainers")
+	testImplementation("org.awaitility:awaitility-kotlin")
+	testImplementation("com.fasterxml.jackson.module:jackson-module-kotlin")
+	testImplementation("org.springframework.boot:spring-boot-starter-webflux") // For WebTestClient
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
