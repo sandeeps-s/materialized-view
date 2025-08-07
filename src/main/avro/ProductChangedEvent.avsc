@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "ProductChangedEvent",
+  "namespace": "com.example.avro",
+  "fields": [
+    { "name": "productId", "type": "string" },
+    { "name": "name", "type": "string" },
+    { "name": "price", "type": "double" },
+    { "name": "updatedAt", "type": "long" }
+  ]
+}

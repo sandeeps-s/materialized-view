@@ -1,0 +1,10 @@
+type Query {
+  productById(productId: String!): Product
+}
+
+type Product {
+  productId: String!
+  name: String!
+  price: Float!
+  updatedAt: String!
+}

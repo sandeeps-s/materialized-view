@@ -1,0 +1,47 @@
+{
+  "type": "record",
+  "name": "MaterializedViewEvent",
+  "namespace": "com.fopt.materialized_view.avro",
+  "doc": "Event for materialized view updates",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string",
+      "doc": "Unique identifier for the event"
+    },
+    {
+      "name": "viewName",
+      "type": "string",
+      "doc": "Name of the materialized view"
+    },
+    {
+      "name": "operation",
+      "type": {
+        "type": "enum",
+        "name": "Operation",
+        "symbols": ["CREATE", "UPDATE", "DELETE", "REFRESH"]
+      },
+      "doc": "Type of operation performed on the materialized view"
+    },
+    {
+      "name": "data",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "JSON representation of the data (optional)"
+    },
+    {
+      "name": "timestamp",
+      "type": "long",
+      "doc": "Timestamp when the event occurred (epoch milliseconds)"
+    },
+    {
+      "name": "metadata",
+      "type": {
+        "type": "map",
+        "values": "string"
+      },
+      "default": {},
+      "doc": "Additional metadata as key-value pairs"
+    }
+  ]
+}
